@@ -1,0 +1,14 @@
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\bin\Debug\net9.0\randomnumberConsole.exe
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\bin\Debug\net9.0\randomnumberConsole.deps.json
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\bin\Debug\net9.0\randomnumberConsole.runtimeconfig.json
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\bin\Debug\net9.0\randomnumberConsole.dll
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\bin\Debug\net9.0\randomnumberConsole.pdb
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\randomnumberConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\randomnumberConsole.AssemblyInfoInputs.cache
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\randomnumberConsole.AssemblyInfo.cs
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\randomnumberConsole.csproj.CoreCompileInputs.cache
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\randomnumberConsole.dll
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\refint\randomnumberConsole.dll
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\randomnumberConsole.pdb
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\randomnumberConsole.genruntimeconfig.cache
+C:\Users\ewurabenafilson\OneDrive\Desktop\guessRandomNUmber\randomnumberConsole\obj\Debug\net9.0\ref\randomnumberConsole.dll
